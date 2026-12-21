@@ -82,7 +82,7 @@ header img{height:36px;background:#fff;padding:3px;transform:rotate(-6deg);box-s
 .msg{font-size:16px;margin-top:6px;line-height:1.4}
 .copie{font-size:13px;word-break:break-word;margin-top:10px}
 </style><link rel="manifest" href="manifest.webmanifest">
-<meta name="theme-color" content="#F90290">
+<meta name="theme-color" content="#111111">
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
 <meta name="mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-capable" content="yes">
@@ -101,6 +101,116 @@ header img{height:36px;background:#fff;padding:3px;transform:rotate(-6deg);box-s
 #instPop #instOui{background:#F90290;color:#fff;box-shadow:0 4px 0 #a10060}
 #instPop #instOui:active{transform:translateY(3px);box-shadow:none}
 #instPop #instNon{background:#e8e6e0;color:#5a5a70;box-shadow:0 4px 0 #c9c6bd}
+</style>
+<style id="da-wiki">
+/* DA WikiGlucksmann : surcharge ajoutee apres les styles d'origine (aucun texte ni JS modifie) */
+:root{--rose:#F90290;--bleu:#00329E;--nuit:#111111;--creme:#f8f8f4;--rc:#F90290;--bc:#00329E;--jaune:#FFF100;--noir:#111111;--bleu-wiki:#1a6ec7;--cyan:#83FFFF;--vert:#13853b;--rouge:#d3181e}
+body{background:var(--creme)!important;color:var(--noir);font-family:'Helvetica Neue',Helvetica,Arial,sans-serif}
+.A,.titre,.pts,.etq,.guil,.tampon,.btns button,.verdict,.gros,.h1,.duo span,.fin-t,.paliers div,.big,.palier{font-family:'Helvetica Neue',Helvetica,Arial,sans-serif;text-transform:none;letter-spacing:0}
+/* bandeau haut noir pleine largeur */
+header{position:relative;isolation:isolate;padding:10px 2px 12px;margin-bottom:6px;gap:10px;justify-content:flex-start}
+header::before{content:"";position:absolute;top:0;bottom:0;left:-100vmax;right:-100vmax;background:var(--noir);border-bottom:5px solid var(--jaune);z-index:-1}
+header img{transform:none;box-shadow:none;border-radius:10px;height:38px;padding:4px}
+.titre{font-weight:900;font-size:22px;text-shadow:none;color:#fff;flex:1;letter-spacing:-.3px}
+.pts{font-weight:800;font-size:17px;background:var(--jaune);color:var(--noir);border:none;border-radius:999px;padding:5px 14px;transform:none;box-shadow:none}
+/* cadran : textes et aiguille lisibles sur creme */
+.cadran path:nth-of-type(2){stroke:var(--bleu)}
+.cadran text{fill:var(--noir);font-family:'Helvetica Neue',Helvetica,Arial,sans-serif;font-weight:900;font-size:13px}
+.cadran{overflow:visible}
+.cadran line{stroke:var(--noir)}
+.cadran polygon{fill:var(--noir);stroke:var(--noir)}
+.cadran circle{stroke:var(--jaune)}
+/* pastilles de progression */
+.pips i{background:#e4e4de;border-color:#c4c4bc}
+.pips i.ok{background:var(--vert);border-color:var(--vert)}
+.pips i.ko{background:var(--rouge);border-color:var(--rouge)}
+.pips i.cur{border-color:var(--noir);background:var(--jaune);box-shadow:none}
+/* cartes glissables */
+.carte{border:3px solid var(--jaune);border-radius:18px;box-shadow:0 4px 14px rgba(0,0,0,.08)}
+.carte.dessous{transform:translateY(10px) scale(.95);border-color:#e6e2a0;box-shadow:0 4px 14px rgba(0,0,0,.05)}
+.carte.dessus{box-shadow:0 6px 18px rgba(0,0,0,.12)}
+.etq{font-weight:800;font-size:13px;background:var(--bleu-wiki);color:#fff;border:none;border-radius:999px;padding:5px 14px;transform:none;box-shadow:none;top:-15px}
+.guil{color:var(--rose);font-family:Georgia,'Times New Roman',serif;font-weight:900}
+.avant{color:var(--noir);background:var(--jaune);display:inline-block;align-self:flex-start;padding:2px 6px;text-transform:none;letter-spacing:0}
+.txt{color:var(--noir);font-weight:800}
+.tampon{font-weight:900;font-size:20px;border:3px solid;border-radius:999px;padding:4px 14px;background:#fff}
+.tampon.g{color:var(--rose);transform:none}.tampon.m{color:var(--bleu);transform:none}
+/* boutons des deux camps */
+.btns button{font-weight:800;font-size:18px;border:none;border-radius:999px;padding:12px 6px;box-shadow:0 4px 12px rgba(0,0,0,.15)}
+.btns button i{font-size:20px}
+.btns button:active{transform:scale(.97)}
+.bG{background:var(--rose);color:#fff;box-shadow:0 4px 12px rgba(249,2,144,.3)}
+.bM{background:var(--bleu);color:#fff;box-shadow:0 4px 12px rgba(0,50,158,.3)}
+/* feuille reponse */
+.voile{background:rgba(17,17,17,.55)}
+.feuille{border:none;border-top:6px solid var(--jaune);box-shadow:0 -6px 20px rgba(0,0,0,.15)}
+.verdict{font-weight:900;font-size:22px;border:none;border-radius:999px;padding:5px 16px;transform:none;top:-20px}
+.verdict.ok{background:var(--vert);box-shadow:0 4px 12px rgba(0,0,0,.15)}.verdict.ko{background:var(--rouge);box-shadow:0 4px 12px rgba(0,0,0,.15)}
+.signe{border-width:6px}
+.signe.ok{background:var(--vert);box-shadow:0 6px 20px rgba(0,0,0,.2)}.signe.ko{background:var(--rouge);box-shadow:0 6px 20px rgba(0,0,0,.2)}
+.qui{color:var(--noir);font-weight:700}.qui b{color:var(--bleu)}.qui b.gg{color:var(--rose)}
+.ctx{color:#333}.ctx a{color:var(--bleu-wiki);border-bottom:2px solid var(--jaune)}
+.gros{font-weight:800;font-size:20px;border:none;border-radius:999px;background:var(--noir);color:#fff;box-shadow:0 4px 12px rgba(0,0,0,.2)}
+.gros:active{transform:scale(.98);box-shadow:none}
+.feuille .gros{border:none}
+.gros.bleu{background:var(--jaune);color:var(--noir);box-shadow:0 4px 12px rgba(0,0,0,.12)}.gros.bleu:active{box-shadow:none}
+#defi{color:var(--jaune)}
+/* ecrans accueil / fin */
+.ecran{background:linear-gradient(var(--noir) 0 118px,var(--jaune) 118px 123px,var(--creme) 123px)!important}
+.ecran .in{color:var(--noir)}
+.ecran .logo{transform:none;box-shadow:none;border-radius:12px;width:110px}
+.h1{font-weight:900;font-size:52px;letter-spacing:-1px;margin:26px 0 4px;color:var(--noir)}
+.h1 span{background:var(--jaune);color:var(--noir);transform:none;box-shadow:none;padding:0 8px;border-radius:6px}
+.duo span{font-weight:800;font-size:17px;border:none;border-radius:999px;padding:7px 16px;color:#fff}
+.duo .g{background:var(--rose);transform:none;box-shadow:none}.duo .m{background:var(--bleu);transform:none;box-shadow:none}
+.intro{border:3px solid var(--jaune);border-radius:18px;box-shadow:0 4px 14px rgba(0,0,0,.08);color:var(--noir)}
+.intro b{color:var(--noir);background:var(--jaune);padding:0 3px}
+.pied{color:#777}.pied a{color:var(--bleu-wiki)}
+#fin{background:linear-gradient(var(--noir) 0 76px,var(--jaune) 76px 81px,var(--creme) 81px)!important}
+#fin .in{padding-top:24px}
+#fin .scene{margin-top:34px}
+.fin-t{font-weight:900;font-size:24px;color:#fff}
+.paliers div{color:#6f6f6f;font-weight:800}
+.paliers div.on{background:var(--jaune);color:var(--noir);transform:none;box-shadow:none;border-radius:999px;padding:3px 12px}
+.resultat{border:3px solid var(--jaune);border-radius:18px;box-shadow:0 4px 14px rgba(0,0,0,.08)}
+.big{font-weight:900;color:var(--rose);text-shadow:none;letter-spacing:-2px}
+.palier{font-weight:900;color:var(--noir)}
+.copie{color:var(--noir)}
+.son{border-radius:999px}
+#instPop{border-color:var(--jaune)!important;box-shadow:0 4px 14px rgba(0,0,0,.15)!important}
+#instPop button{font-family:'Helvetica Neue',Helvetica,Arial,sans-serif!important;text-transform:none!important;border-radius:999px!important;border:none!important}
+#instPop #instOui{background:var(--noir)!important;color:var(--jaune)!important;box-shadow:none!important}
+#instPop #instNon{box-shadow:none!important}
+</style>
+<style id="da-wiki-v2">
+/* v2 : plus de couleur, fond rose facon carte vedette du wiki */
+body{background:radial-gradient(circle at 20% 15%,rgba(255,241,0,.18) 0 2px,transparent 3px) 0 0/46px 46px,radial-gradient(circle at 70% 60%,rgba(255,255,255,.22) 0 1.5px,transparent 2.5px) 0 0/34px 34px,#F90290!important}
+.cadran text{fill:#fff}
+.cadran line{stroke:#fff}
+.cadran polygon{fill:#fff;stroke:#fff}
+.cadran path:nth-of-type(2){stroke:#00329E}
+.pips i{background:rgba(255,255,255,.35);border-color:rgba(255,255,255,.6)}
+.pips i.cur{background:#FFF100;border-color:#111}
+.carte{box-shadow:0 8px 22px rgba(0,0,0,.18)}
+.carte.dessous{border-color:#FFF100;opacity:.9}
+.bG{background:#FFF100;color:#111;box-shadow:0 4px 12px rgba(0,0,0,.2)}
+.bM{background:#00329E;color:#fff;box-shadow:0 4px 12px rgba(0,0,0,.2)}
+.tampon.g{color:#111;border-color:#FFF100;background:#FFF100}
+.duo .g{background:#FFF100;color:#111}
+.qui b.gg{color:#F90290}
+.ecran{background:linear-gradient(#111 0 118px,#FFF100 118px 123px,#F90290 123px)!important}
+#fin{background:linear-gradient(#111 0 76px,#FFF100 76px 81px,#F90290 81px)!important}
+.ecran .in,.h1{color:#fff}
+.paliers div{color:rgba(255,255,255,.8)}
+.big{color:#F90290}
+.pied{color:rgba(255,255,255,.85)}.pied a{color:#fff;text-decoration:underline}
+.copie{color:#fff}
+.gros{background:#111;color:#FFF100}
+.gros.bleu{background:#FFF100;color:#111}
+.btns .bG{background:#FFF100;color:#111}
+.btns .bM{background:#00329E;color:#fff}
+.cadran path:nth-of-type(1){stroke:#FFF100}
+.cadran circle{fill:#111;stroke:#FFF100}
 </style>
 <script>
 (function(){

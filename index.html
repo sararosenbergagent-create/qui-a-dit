@@ -81,6 +81,7 @@ header img{height:36px;background:#fff;padding:3px;transform:rotate(-6deg);box-s
 .palier{font-family:Anton,Impact,sans-serif;font-size:24px;text-transform:uppercase;color:var(--bleu);margin-top:4px}
 .msg{font-size:16px;margin-top:6px;line-height:1.4}
 .copie{font-size:13px;word-break:break-word;margin-top:10px}
+body:has(#accueil.cache) #instPop{display:none!important}
 </style><link rel="manifest" href="manifest.webmanifest">
 <meta name="theme-color" content="#111111">
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
@@ -332,7 +333,7 @@ function finir(){const n=deck.length;let p=0;PALIERS.forEach((x,k)=>{if(score>=x
 $("paliers").innerHTML=PALIERS.map(x=>'<div>'+x[1]+'</div>').join("");
 const h=250/n;$("cases").innerHTML=deck.map((_,k)=>'<rect x="28" y="'+(264-(k+1)*h+1.5)+'" width="64" height="'+(h-3)+'" rx="3" fill="#F90290" opacity="0" id="cs'+k+'"/>').join("");
 $("final").textContent="0/"+n;$("palier").textContent="";$("msg").textContent="";$("fin").classList.remove("cache");$("fin").scrollTop=0;
-const t0=performance.now(),D=2000;let fini=false;setTimeout(()=>{if(!fini)pas(t0+D)},D+400);const pas=t=>{if(fini)return;const k=Math.min(1,(t-t0)/D);if(k>=1)fini=true,e=1-Math.pow(1-k,3),v=Math.round(score*e);
+const t0=performance.now(),D=2000;let fini=false;setTimeout(()=>{if(!fini)pas(t0+D)},D+400);const pas=t=>{if(fini)return;const k=Math.min(1,(t-t0)/D),e=1-Math.pow(1-k,3),v=Math.round(score*e);if(k>=1)fini=true;
  for(let j=0;j<n;j++){const r=$("cs"+j);if(r)r.setAttribute("opacity",j<v?(j%2?".85":"1"):"0")}
  $("final").textContent=v+"/"+n;let q=0;PALIERS.forEach((x,kk)=>{if(v>=x[0])q=kk});[...$("paliers").children].forEach((d,kk)=>d.classList.toggle("on",kk==q));
  if(k<1)requestAnimationFrame(pas);else{$("palier").textContent=PALIERS[p][1];const r=n-score;
